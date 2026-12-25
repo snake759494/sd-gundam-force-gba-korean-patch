@@ -1,0 +1,8 @@
+work/
+*.gba
+*.sav
+*.xdelta
+*.ttf
+*.state
+*.dll
+__pycache__/

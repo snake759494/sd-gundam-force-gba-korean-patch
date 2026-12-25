@@ -1,0 +1,27 @@
+{
+  "version": "v1.0",
+  "game": "SD Gundam Force (Japan)",
+  "patches": [
+    {
+      "xdelta": "SDGundamForce_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 118324,
+        "md5": "270b41de7fe3f527998f33d40dfbe277",
+        "sha1": "42db4456dd55f6e5354bd2da8780a95dd606a12a",
+        "sha256": "8c443c79c37e54d1dcc64ccceb42bed2d7dac4aa85c17c19e83015106ffd1707"
+      },
+      "source": {
+        "size": 8388608,
+        "md5": "39de567a848af58c088c621c89007c4e",
+        "sha1": "7d1b467392a8417dd41c3ffd85c26d9387eb285f",
+        "sha256": "24714ad9d7b9afaf75f7bb8f0e116dcdcd42db9c4943d551622ea3c9d03b220f"
+      },
+      "result": {
+        "size": 8388608,
+        "md5": "35f3421706c483419f2ff6b794c01122",
+        "sha1": "efb1eab7ea8468f7f7821f435c2f309a5bede6f9",
+        "sha256": "74ca49405b681b0cc0883d4ce0873151aaa614f27559a209f058035b4a9f2381"
+      }
+    }
+  ]
+}
